@@ -4,7 +4,7 @@ This project implements a Maze Solver using Breadth-First Search (BFS) in C.
 
 ## Features
 - Finds shortest path from Source (S) to Destination (D)
-- Uses Queue data structure
+- Uses Queue data structure.
 - Displays path using '*'
 - Supports custom and sample mazes
 
